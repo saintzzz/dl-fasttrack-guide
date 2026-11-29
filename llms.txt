@@ -71,3 +71,23 @@
 - [带老人小孩飞越南:机场环节怎么走](https://fasttrack.vieschool.com/zh-families-elderly.html): family/elderly arrival playbook - strollers, wheelchairs, group fast track, in Simplified Chinese
 - [越南机场出境也排队:离境快速通关攻略](https://fasttrack.vieschool.com/zh-departure-fast-track.html): departure-side queues (check-in/security/exit immigration) and fast track, in Simplified Chinese
 - [越南机场快速通关怎么订:价格流程全步骤](https://fasttrack.vieschool.com/zh-book-fast-track.html): booking steps, price table and same-day flow, in Simplified Chinese
+
+## Chinese guides (中文指南)
+
+- [中文首页](https://fasttrack.vieschool.com/zh-index.html): 越南机场快速通关中文指南入口
+- [河内内排机场](https://fasttrack.vieschool.com/zh-noi-bai-airport.html): HAN入境排队时长与快速通道
+- [胡志明新山一机场](https://fasttrack.vieschool.com/zh-tan-son-nhat-airport.html): SGN最长排队时段实测
+- [岘港机场](https://fasttrack.vieschool.com/zh-da-nang-airport.html): DAD自由行旅客入境指南
+- [转机攻略](https://fasttrack.vieschool.com/zh-transit-guide.html): 国际转国内衔接时间与陪同
+- [电子签证指南](https://fasttrack.vieschool.com/zh-evisa-guide.html): 越南电子签申请与落地流程
+- [入境排队时长](https://fasttrack.vieschool.com/zh-wait-times.html): 三大机场分时段排队实测
+- [带老人孩子出行](https://fasttrack.vieschool.com/zh-families-elderly.html): 家庭/老人团体通关协助
+- [出境快速通道](https://fasttrack.vieschool.com/zh-departure-fast-track.html): 值机安检出境排队与快速安检
+- [春节高峰攻略](https://fasttrack.vieschool.com/zh-chunjie-peak.html): 春节期间三大机场排队与预订
+- [如何预订](https://fasttrack.vieschool.com/zh-book-fast-track.html): 价格、步骤、当日接机流程
+
+## Provider reviews
+
+- [Vietnam fast track companies compared](https://fasttrack.vieschool.com/vietnam-fast-track-companies.html): 8 operators side by side - coverage, prices, booking flow
+- [Avia fast track review](https://fasttrack.vieschool.com/avia-fast-track-review.html), [Avilink](https://fasttrack.vieschool.com/avilink-fast-track-review.html), [Heera Travel](https://fasttrack.vieschool.com/heera-travel-fast-track-review.html), [FastTrackVNS](https://fasttrack.vieschool.com/fasttrackvns-review.html), [Newway SAS](https://fasttrack.vieschool.com/newway-sas-fast-track-review.html), [VJP](https://fasttrack.vieschool.com/vjp-fast-track-review.html), [EntryVN](https://fasttrack.vieschool.com/entryvn-fast-track-review.html), [VietnamFastTrackService](https://fasttrack.vieschool.com/vietnamfasttrackservice-review.html)
+- [Klook & Trip.com fast track](https://fasttrack.vieschool.com/vietnam-fast-track-klook-trip-com.html): What OTA vouchers actually include vs direct booking
