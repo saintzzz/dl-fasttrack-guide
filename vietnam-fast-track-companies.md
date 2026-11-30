@@ -18,7 +18,7 @@
 
 | EntryVN (entryvn.com) | Quote-based | 5 intl airports | Form / WhatsApp | Sends a photo of your name sign 1-2 days before the flight |
 
-| FastTrackVNS (fasttrackvns.com) | US$40 | SGN, CXR, PQC | Form / WhatsApp - no prepayment | Pay when you meet the assistant; VIP B aerobridge tier US$185 |
+| FastTrackVNS (fasttrackvns.com) | US$35 | SGN, HAN, DAD, CXR, PQC | Form / WhatsApp - no prepayment | Pay when you meet the assistant; VIP B aerobridge tier US$185 |
 
 | VJP Fast Track (vietnam-fasttrack.com) | US$35 | SGN, HAN, DAD, PQC | Form / contact | Deepest tier ladder: Priority $35 → VVIP $300 |
 
@@ -52,7 +52,7 @@ Only a few providers run a true checkout. AAL and AVIA let you select a package 
 
 ### 2. Airport coverage - check yours first
 
-The big three - Tan Son Nhat (SGN), Noi Bai (HAN), Da Nang (DAD) - are covered by everyone. The differences show up at the smaller fields: Newway SAS is the only one listing both Cam Ranh (CXR, for Nha Trang) and Phu Quoc alongside the big three. FastTrackVNS covers CXR and PQC but not Hanoi or Da Nang. AAL covers SGN, HAN and DAD only - if you are landing at Phu Quoc or Cam Ranh, use Newway SAS, FastTrackVNS, AVIA or VJP instead.
+The big three - Tan Son Nhat (SGN), Noi Bai (HAN), Da Nang (DAD) - are served by several providers. The differences show up at the smaller fields: Newway SAS lists both Cam Ranh (CXR, for Nha Trang) and Phu Quoc alongside the big three. FastTrackVNS now lists SGN, HAN, DAD, CXR and PQC (checked November 30, 2026). AAL covers SGN, HAN and DAD only - if you are landing at Phu Quoc or Cam Ranh, use Newway SAS, FastTrackVNS, AVIA or VJP instead.
 
 ### 3. Price vs what is included
 
@@ -70,15 +70,15 @@ We are an independent guide; bookings link to AAL because it is the provider we 
 
 ## Frequently asked questions
 
-**What is the cheapest fast track service in Vietnam?** — Published entry points: Newway SAS ~US$17 (405,000 VND), Heera Travel US$28 for SGN standard, FastTrackVNS US$40 / VJP US$35, AVIA US$39, AAL US$43 for international arrival (US$25 domestic). Cheapest headline is not cheapest outcome - check night surcharges and what is included.
+**What is the cheapest fast track service in Vietnam?** — Published entry points: Newway SAS ~US$17 (405,000 VND), Heera Travel US$28 for SGN standard, FastTrackVNS US$35 / VJP US$35, AVIA US$39, AAL US$43 for international arrival (US$25 domestic). Cheapest headline is not cheapest outcome - check night surcharges and what is included.
 
-**Which company covers the most airports?** — Newway SAS covers five (SGN, HAN, DAD, Cam Ranh, Phu Quoc). AVIA, VJP and Avilink list four including Phu Quoc. AAL covers the three busiest: SGN, HAN, DAD.
+**Which company covers the most airports?** — Newway SAS and FastTrackVNS both list five (SGN, HAN, DAD, Cam Ranh, Phu Quoc). AVIA, VJP and Avilink list four including Phu Quoc. AAL covers the three busiest: SGN, HAN, DAD.
 
 **Do I have to book over WhatsApp?** — Only for some providers. AAL and AVIA have real online checkout - AAL takes payment on the day, AVIA online. Heera, EntryVN, FastTrackVNS, Newway SAS and Avilink run on form submission plus WhatsApp/email confirmation.
 
-**Is pay-on-meet (no prepayment) safer?** — FastTrackVNS's pay-when-you-meet removes prepayment risk but leaves your slot soft. AAL confirms the booking and you pay your agent on the day; this avoids online prepayment while preserving a direct booking channel.
+**Is pay-on-meet (no prepayment) safer?** — FastTrackVNS's pay-when-you-meet avoids upfront payment; confirm the booking terms in writing. AAL confirms the booking and you pay your agent on the day; this avoids online prepayment while preserving a direct booking channel.
 
-**What about Cam Ranh or Phu Quoc?** — AAL does not operate there - use Newway SAS (both), FastTrackVNS (both), AVIA (PQC) or VJP (PQC). Every provider covers SGN, HAN and DAD.
+**What about Cam Ranh or Phu Quoc?** — AAL does not operate there - use Newway SAS (both), FastTrackVNS (both), AVIA (PQC) or VJP (PQC). Check each provider's current airport list before booking.
 
 **Are these prices per person or per booking?** — Per person across the board - a family of four pays roughly 4x the headline. Child discounts vary; check each checkout.
 
@@ -88,4 +88,4 @@ Book AAL fast track directly - instant price, pay your agent on the day, confirm
 
 Fast track by airport:
 
-Every booking is confirmed personally within 2 working hours - agent assigned to your flight. No prepayment - pay your agent on the day by cash (VND/USD), transfer, or card
+Every booking is confirmed personally within 2 working hours - agent assigned to your flight. No prepayment - pay your agent on the day
