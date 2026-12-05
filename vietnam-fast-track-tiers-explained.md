@@ -4,7 +4,7 @@
 > Markdown mirror of https://fasttrack.vieschool.com/vietnam-fast-track-tiers-explained.html
 
 
-## The ladder at a glance (arrival, SGN prices)
+## The reference ladder at a glance (AAL published prices, arrival SGN)
 
 | What's included | Priority 1,130,000 VND | Business Class 1,550,000 VND | VIP 3,100,000 VND |
 
