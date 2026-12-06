@@ -34,3 +34,5 @@
 - 厅里拉客的司机不要理
 
 预订: https://fasttrack.aal.vn/zh/booking?ref=DLDIGITAL&utm_source=dlsite (2个工作小时内确认,见面当天付现金)
+
+中文咨询 - 微信/电话: +84 948 042 989(微信同号)· 无需预付,机场见面后付款(现金/转账/刷卡)。

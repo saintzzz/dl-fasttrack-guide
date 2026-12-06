@@ -35,3 +35,7 @@ For official visa status, use the government's e-visa portal and your applicatio
 - Guide requests: airports or arrival situations not covered yet - transit between terminals, land-border crossings, group sizes above 10.
 
 We answer within two working days. For anything time-critical on the day of travel, contact the operator directly - their confirmation email includes the on-day WhatsApp line.
+
+## 中文咨询服务
+
+中文咨询越南机场快速通关 - 微信/电话: +84 948 042 989(微信同号)。无需预付,机场见面后付款。
