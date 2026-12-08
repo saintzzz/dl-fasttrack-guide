@@ -48,6 +48,34 @@ Skip-it case: a quiet afternoon or late-evening departure outside holiday season
 
 The service mirrors arrival fast track in reverse - same agent model, same priority lanes, different direction. If you booked arrival fast track and found it worthwhile, departure is the same product on the way home. Transit packages bridge international↔domestic connections (see the meet and greet overview for all three types).
 
+## What departure fast track costs - real prices per passenger
+
+Prices are **per passenger**, because every traveler is named on the airport police manifest - a family of four needs four slots. International departure service at the three main airports:
+
+| Tier | What you get | Price per passenger |
+|---|---|---|
+| **Priority Send-Off** | Check-in assist, priority security lane, priority exit-immigration lane, escort airside | 880,000-1,250,000 VND (~US$35-50) depending on airport |
+| **Business Class Send-Off** | Priority service plus lounge access before boarding | 1,030,000-1,950,000 VND (~US$41-78) |
+| **VIP Send-Off** | Kerbside meet, dedicated escort through every step, lounge, walk to the gate at boarding time | 1,450,000-2,650,000 VND (~US$58-106) |
+
+Noi Bai (HAN) sits at the lower end of each band, Da Nang (DAD) in the middle, Tan Son Nhat (SGN) at the top. Domestic departure versions run 250,000-1,100,000 VND. The exact price for your airport and date shows before you confirm - no prepayment, you pay the agent on the day.
+
+**Group math:** a couple on the Priority tier at HAN pays 1,760,000 VND total; a family of four at SGN pays 5,000,000 VND. Prices multiply by passport, not by booking.
+
+## Priority security vs priority immigration - confirm both before paying
+
+Departure fast track is not one lane but two separate bottlenecks, and some providers sell packages that cover only one of them. Before paying any provider, get written answers to three questions:
+
+- **Is priority security screening included?** The security X-ray queue is a separate lane from immigration. Cheap packages sometimes skip it.
+- **Is priority exit immigration genuinely included?** This is the crew/diplomat lane at passport control - the longest queue at morning banks.
+- **Where exactly does the service end?** Airside after immigration, at a lounge, or at the gate?
+
+Every tier we list includes both priority lanes - the price difference buys lounge access and depth of escort, not the lanes themselves.
+
+## How far in advance to book
+
+Book once your flight is fixed - every booking is confirmed personally within 2 working hours with an agent assigned to your flight. At Tet and holiday peaks slots sell out days ahead. Last-minute requests are often accommodated but cannot be guaranteed at peak.
+
 ## Frequently asked questions
 
 **What does departure fast track include?** — Terminal meet, check-in/bag-drop help, priority security, priority exit immigration, escort to gate or lounge. Three queues become one guided walk.
