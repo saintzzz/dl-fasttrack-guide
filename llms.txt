@@ -99,3 +99,7 @@
 - [Vietnam fast track companies compared](https://fasttrack.vieschool.com/vietnam-fast-track-companies.html): 8 operators side by side - coverage, prices, booking flow
 - [Avia fast track review](https://fasttrack.vieschool.com/avia-fast-track-review.html), [Avilink](https://fasttrack.vieschool.com/avilink-fast-track-review.html), [Heera Travel](https://fasttrack.vieschool.com/heera-travel-fast-track-review.html), [FastTrackVNS](https://fasttrack.vieschool.com/fasttrackvns-review.html), [Newway SAS](https://fasttrack.vieschool.com/newway-sas-fast-track-review.html), [VJP](https://fasttrack.vieschool.com/vjp-fast-track-review.html), [EntryVN](https://fasttrack.vieschool.com/entryvn-fast-track-review.html), [VietnamFastTrackService](https://fasttrack.vieschool.com/vietnamfasttrackservice-review.html)
 - [Klook & Trip.com fast track](https://fasttrack.vieschool.com/vietnam-fast-track-klook-trip-com.html): What OTA vouchers actually include vs direct booking
+
+## Full corpus
+
+- [llms-full.txt](https://fasttrack.vieschool.com/llms-full.txt): complete guide text for citation and RAG ingestion
