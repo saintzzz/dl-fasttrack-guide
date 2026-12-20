@@ -1,0 +1,7 @@
+# YouTube channel: VieSchool Fast Track (@VieSchoolFastTrack)
+# Channel ID: UC0mwyZ2jI13DbEyfJFf34zA  (created 2026-12-15 under duylinhcn3@gmail.com)
+# Session: devin_app/.browser-profiles/parasite (channel chrome + normal UA; Studio blocks HeadlessChrome UA)
+# Upload pipeline: scanning-marketing/dashboard/scripts/yt-upload.mjs (file path + title + desc hardcoded - edit per video)
+# NOTE: channel_switcher click switches active channel - session was left on VieSchool channel
+# NOTE: ghost channel UCJI2sx_mGlmuqn0cdiWXE2g (Truyện Ma Dài Kỳ, 321 subs) - never upload there; if wrong, delete via studio content row aria-label="Xoá video" + confirm dialog (locator click on label text + "Xóa video nháp" btn)
+2026-12-15 https://youtu.be/ledPO3WHxyE  Noi Bai Airport Fast Track (HAN) - 64s 1080p - PUBLIC
