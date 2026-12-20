@@ -53,3 +53,22 @@ help; only real information gain per page can.
   weak cluster), pairwise shingle overlap in the airport triplet drops
   materially, pages keep FAQ/Article schema, visual structure unbroken.
 - Redeploy + IndexNow/GSC resubmission for all touched URLs.
+
+## Completion log (2026-12-20)
+
+- zh commercial batch (6 pages): 116-173w -> 804-1061w. Real per-airport
+  price tables (VND + CNY conversions), mainland-traveler payment logic
+  (no-prepay cash-on-service), booking timeline, tier selection guidance.
+- zh informational batch (10 pages): 119-209w -> 691-1111w. Airport-specific
+  terminal flows, wait-time variables, transit decision tables, evisa
+  pitfalls, Tet 2026 (Feb 17) peak planning.
+- en weak cluster (7 pages): 482-665w -> 816-1000w. Live pricing tables,
+  season-by-season breakdowns, connection-time honesty, holiday playbook.
+- Airport triplet differentiation: +unique per-airport blocks (live prices,
+  terminal-specific facts, ground transport) - 968-1083w -> 1263-1343w.
+- Total: 26 pages deepened. Visual-verified (table styling matches
+  template). Deployed commit 8eafad2, verified live on
+  fasttrack.vieschool.com. IndexNow 200 for all 26 URLs.
+- Measurement baseline for follow-up: GSC verdicts as of 2026-12-20 -
+  re-inspect in 2-4 weeks; expectation is "Crawled - currently not
+  indexed" verdicts begin flipping as recrawl discovers the new depth.
