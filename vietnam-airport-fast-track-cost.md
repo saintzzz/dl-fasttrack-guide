@@ -48,8 +48,8 @@ These are the operator's current list prices in Vietnamese dong, with rough conv
 | Service | SGN (Saigon) | HAN (Hanoi) | DAD (Da Nang) |
 |---|---|---|---|
 | International arrival - priority lane | 1,130,000d (~$45) | 880,000d (~$35) | 900,000d (~$36) |
-| International arrival - business class | - | 1,030,000d (~$41) | 1,250,000d (~$50) |
-| International arrival - VIP | 1,550,000d (~$62) | 1,450,000d (~$58) | 2,650,000d (~$106) |
+| International arrival - business class | 1,550,000d (~$62) | 1,030,000d (~$41) | 1,250,000d (~$50) |
+| International arrival - VIP | - (top tier is VIP B) | 1,450,000d (~$58) | 2,650,000d (~$106) |
 | International arrival - VIP B (non-stop special lane, business-class pax only) | 3,100,000d (~$124) | - | - |
 | International departure - priority | 1,250,000d (~$50) | 880,000d (~$35) | 1,050,000d (~$42) |
 | International transit escort | 1,850,000d (~$74) | 1,650,000d (~$66) | on request |

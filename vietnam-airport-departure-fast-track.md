@@ -34,7 +34,7 @@ Prices are **per passenger**, because every traveler is named on the airport pol
 | Tier | What you get | Price per passenger |
 |---|---|---|
 | **Priority Send-Off** | Check-in assist, priority security lane, priority exit-immigration lane, escort airside | 880,000-1,250,000 VND (~US$35-50) depending on airport |
-| **Business Class Send-Off** | Priority service plus check-in, baggage drop and boarding pass at the priority counter | 1,030,000-1,350,000 VND (~US$41-54) |
+| **Business Class Send-Off** | Priority service plus check-in, baggage drop and boarding pass at the priority counter | 1,030,000-1,950,000 VND (~US$41-78) |
 | **VIP Send-Off** | Kerbside meet, dedicated escort through every step, walk to the gate at boarding time | 1,450,000-2,650,000 VND (~US$58-106) |
 
 Noi Bai (HAN) sits at the lower end of each band, Da Nang (DAD) in the middle, Tan Son Nhat (SGN) at the top - SGN is the busiest airport in the country and its priority lanes cost more to staff. Domestic departure versions run 250,000-1,100,000 VND. The exact price for your airport and date shows before you confirm - no prepayment, you pay the agent on the day.

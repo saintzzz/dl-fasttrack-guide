@@ -8,7 +8,7 @@ Every Vietnam fast track provider sells the same four-rung ladder under differen
 
 ## The reference ladder at a glance (AAL published prices, arrival SGN)
 
-| What's included | Priority 1,130,000 VND | VIP 1,550,000 VND | VIP B 3,100,000 VND |
+| What's included | Priority 1,130,000 VND | Business Class 1,550,000 VND | VIP B 3,100,000 VND |
 |---|---|---|---|
 | Meet at the immigration area | ✓ | ✓ + name board | ✓ + name board |
 | Immigration lane | Priority booth | Priority booth | Special-priority - staff complete the formalities, you walk through without stopping |
@@ -29,7 +29,7 @@ Gate meet, priority lane, guidance to baggage. This is the entire reason fast tr
 
 ## Business Class - the middle rung
 
-Adds name-board greeting, visa-on-arrival assistance, and escort through to transport - and on departure, priority check-in counters plus priority security. Named for what it is: the business-class ground experience without the business-class ticket. One catch: Business Class is a Hanoi and Da Nang product - it is not sold at Tan Son Nhat, where the middle rung is VIP proper (1,550,000 VND arrival).
+Adds name-board greeting, visa-on-arrival assistance, and escort through to transport - and on departure, priority check-in counters plus priority security. Named for what it is: the business-class ground experience without the business-class ticket. At Tan Son Nhat the middle rung is also sold as Business Class (1,550,000 VND arrival) - the SGN ladder runs Priority, Business Class, then VIP B, with no separate plain-VIP-named product.
 
 **Book this if:** you are on a VoA approval letter (the visa desk alone adds 20-40 minutes), or departing during check-in rush.
 

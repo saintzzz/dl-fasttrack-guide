@@ -67,7 +67,7 @@ Skip-it case: a quiet midday midweek arrival in low season. Even then, expect ~3
 | Service | Price (VND) | Approx. USD |
 |---|---|---|
 | International arrival - priority meet and greet | 1,130,000d | ~$45 |
-| International arrival - VIP | 1,550,000d | ~$62 |
+| International arrival - business class | 1,550,000d | ~$62 |
 | International arrival - VIP B (non-stop special-priority lane, business-class passengers) | 3,100,000d | ~$124 |
 | International departure - priority send-off | 1,250,000d | ~$50 |
 | International-domestic transit escort | 1,850,000d | ~$74 |

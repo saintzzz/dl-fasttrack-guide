@@ -18,20 +18,20 @@ This page is for travelers ready to book - the actual booking flow, what each pa
 
 | Airport | Priority | Business Class | VIP |
 |---|---|---|---|
-| SGN - Tan Son Nhat | $43 (1,130,000đ) | - | $60 (1,550,000đ) |
+| SGN - Tan Son Nhat | $43 (1,130,000đ) | $60 (1,550,000đ) | $119 (3,100,000đ) |
 | HAN - Noi Bai | $34 (880,000đ) | $40 (1,030,000đ) | $56 (1,450,000đ) |
 | DAD - Da Nang | $35 (900,000đ) | $48 (1,250,000đ) | $102 (2,650,000đ) |
 
-At SGN there is no Business tier - the middle product is VIP proper. VIP B departure (3,300,000d, ~$127) adds the special-priority lane: formalities are handled for you while you wait a few steps away.
+At SGN the top departure tier is VIP B (3,300,000d) - formalities handled for you at the special-priority lane, for business-class passengers. There is no plain-VIP-named product at SGN; the VIP column shows the top tier at each airport.
 
-At SGN there is no Business tier - the middle product is VIP proper. Business-class passengers can also book VIP B at 3,100,000d (~$119): staff complete the immigration formalities for you at a special-priority lane while you walk through without stopping.
+Tier naming varies by airport: at SGN the top tier is VIP B (3,100,000d) - the special-priority service where staff complete the immigration formalities while you walk through without stopping, for business-class passengers. There is no plain-VIP-named product at SGN; the VIP column shows the top tier at each airport.
 
 
 ## International departure packages (Send-Off)
 
 | Airport | Priority | Business Class | VIP |
 |---|---|---|---|
-| SGN - Tan Son Nhat | $48 (1,250,000đ) | - | $75 (1,950,000đ) |
+| SGN - Tan Son Nhat | $48 (1,250,000đ) | $75 (1,950,000đ) | $127 (3,300,000đ) |
 | HAN - Noi Bai | $34 (880,000đ) | $40 (1,030,000đ) | $56 (1,450,000đ) |
 | DAD - Da Nang | $40 (1,050,000đ) | $52 (1,350,000đ) | $102 (2,650,000đ) |
 
